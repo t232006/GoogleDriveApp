@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "GoogleDriveApp": {
+      "commandName": "Project",
+      "commandLineArgs": "\"client_secret.json\" \"1Dqic8xxzK8TM0aDmEY-X0St9ZKqtzq0I\" \"G:\\some folder\\indDictionary\\Dictionary-SQLite\\db\\dictionaryCut.db\""
+    }
+  }
+}
